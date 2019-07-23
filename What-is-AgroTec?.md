@@ -28,5 +28,12 @@ Para cosechar la cebolla cabezona es necesario realizar un proceso de secado. Us
 
 En el departamento de Boyacá algunas asociaciones campesinas poseen estos hornos, pero tienen un problema importante; no se tiene cómo medir la humedad ni la temperatura dentro del bulbo, por lo que queda a consideración de quién está manejando el horno en qué momento retirar la cebolla.
 
-Pasa solucionar esto el equipo de AgroTec desarrolla 
+Pasa solucionar esto el equipo de AgroTec desarrolla un dispositivo capaz de detectar estas variables, a la vez que se comunican por medio de una aplicación móvil o por envío de mensajes de texto.
+
+## ¿Cómo es el funcionamiento?
+
+Una vez se tienen las cebollas dentro del horno, en tres de ellas se introducen agujas (2 por bulbo) que van conectadas al sensor FC-28, el cual mide la conductividad interna y mediante una conversión se obtiene el dato de la humedad. Para tener la información de la temperatura se usa el sensor DHT11, que se encuentra dentro del horno directamente. La lectura de los datos se hacen con la FPGA de la tarjeta MATRIX Creator.
+
+
+
 
